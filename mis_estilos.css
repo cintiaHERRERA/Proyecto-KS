@@ -1,0 +1,8 @@
+#Portafolio img { 
+    width: 30%;
+    margin: 1.4%;
+}
+#Portafolio img {  /* Esto controla las imágenes */
+    max-width: 100%;  /* Para que no se salgan del contenedor */
+    height: auto;
+}
